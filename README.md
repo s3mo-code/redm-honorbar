@@ -8,8 +8,6 @@ the HUD elements and natives that RDR2 already has.
 
 ![In game: location banner, honor bar, money and the bigger minimap](preview_ingame.jpg)
 
-![The honor bar](preview.png)
-
 ## Author
 
 Developed by S3.
