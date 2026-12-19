@@ -9,5 +9,5 @@ version '0.1.0'
 lua54 'yes'
 
 client_scripts {
-    'client/client.lua'
+    'client.lua'
 }
